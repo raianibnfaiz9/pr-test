@@ -17,7 +17,7 @@ export default function App() {
         <p>
           Birds are warm-blooded vertebrates with feathers, wings and beaks.
           Most species can fly, and all of them lay eggs. There are more than
-          10,000 species, from tiny hummingbirds to the ostrich, the largest
+          11,000 species, from tiny hummingbirds to the ostrich, the largest
           living bird. Birds live on every continent and are known for their
           songs, migration and nest-building.
         </p>
