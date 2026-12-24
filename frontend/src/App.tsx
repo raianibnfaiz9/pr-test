@@ -10,7 +10,7 @@ export default function App() {
   return (
     <main className="app">
       <h1>Birds</h1>
-      <p className="app-intro">Select a bird to see its details.</p>
+      <p className="app-intro">Pick two bird to see its details.</p>
 
       <section className="app-about">
         <h2>About birds</h2>
